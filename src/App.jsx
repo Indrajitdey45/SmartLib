@@ -5,6 +5,7 @@ import './App.css'
 import Landingpage from './Components/landingpage'
 import Login from './auth/student_login'
 import Registration from './auth/student_registration'
+import StudentDashboard from './Components/Student/Student_dashboard'
 
 function App() {
   useEffect(() => {
@@ -20,6 +21,7 @@ function App() {
         <Route path="/" element={<Landingpage />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Registration />} />
+        <Route path="/student/dashboard" element={<StudentDashboard />} />
       </Routes>
     </BrowserRouter>
   )
